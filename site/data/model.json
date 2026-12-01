@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:44",
+ "generated_at": "2026-12-01T22:45",
  "source": "Queue-Times.com crowd calendar",
  "adoptRule": {
   "minDays": 8,
@@ -13,9 +13,9 @@
    "levelDays": 45
   },
   "backtest": {
-   "tdl": 16.16,
-   "tds": 16.08,
-   "avg": 16.12,
+   "tdl": 16.58,
+   "tds": 16.13,
+   "avg": 16.35,
    "folds": 6
   },
   "switches": [
@@ -39,54 +39,55 @@
  "parks": {
   "tdl": {
    "coefs": {
-    "m_1": 18.55,
-    "m_2": 26.63,
+    "m_1": 18.37,
+    "m_2": 26.54,
     "m_3": 29.01,
-    "m_4": 15.04,
-    "m_5": 14.37,
-    "m_6": 13.73,
-    "m_7": 1.68,
-    "m_8": 3.78,
-    "m_9": 1.21,
-    "m_10": 20.72,
-    "m_11": 30.92,
-    "m_12": 37.44,
-    "d_offoff": 34.75,
+    "m_4": 15.05,
+    "m_5": 14.29,
+    "m_6": 13.66,
+    "m_7": 1.59,
+    "m_8": 3.62,
+    "m_9": 1.33,
+    "m_10": 20.02,
+    "m_11": 31.69,
+    "m_12": 35.92,
+    "d_offoff": 34.91,
     "d_offwork": 19.96,
-    "d_workoff": 15.65,
-    "d_mon": 15.52,
-    "d_tue": 3.25,
-    "d_thu": 6.72,
-    "d_renkyu_mid": 10.26,
-    "d_renkyu_last": 3.34,
-    "p_newyear": 5.09,
-    "p_spring": 28.73,
-    "p_gw": 2.98,
-    "p_summer": 14.02,
-    "p_obon": 17.74,
-    "p_halloween": 8.82,
-    "p_xmas": 14.11,
-    "p_xmas_day": 5.2,
-    "y_2024": 19.86,
-    "y_2025": 18.21,
-    "y_2026": 29.11,
-    "w_rain_hours": -1.98,
-    "w_rain_hours_off": -0.84,
-    "w_heavy": -1.41,
-    "w_hot": -13.44,
-    "w_cold": -5.51,
-    "w_pre": -9.02,
-    "w_am": -0.05,
-    "w_gust": -0.42,
-    "f_tobiishi": 12.51,
-    "f_after_renkyu": 8.21,
-    "f_kenmin": 6.69,
-    "f_school_trip": 7.36,
-    "f_grad_trip": 15.29,
-    "f_lunar_ny": 5.76,
-    "e_short": -17.98,
-    "e_other_short": 6.47,
-    "p_price": -6.95
+    "d_workoff": 15.49,
+    "d_mon": 15.67,
+    "d_tue": 2.9,
+    "d_thu": 6.68,
+    "d_renkyu_mid": 11.1,
+    "d_renkyu_last": 3.68,
+    "p_newyear": 5.19,
+    "p_spring": 28.74,
+    "p_gw": 2.79,
+    "p_summer": 14.22,
+    "p_obon": 17.54,
+    "p_halloween": 9.57,
+    "p_xmas": 15.09,
+    "p_xmas_day": 5.53,
+    "y_2024": 19.75,
+    "y_2025": 18.09,
+    "y_2026": 29.26,
+    "w_rain_hours": -1.89,
+    "w_rain_hours_off": -0.68,
+    "w_heavy": -1.47,
+    "w_hot": -13.4,
+    "w_cold": -5.42,
+    "w_pre": -9.09,
+    "w_am": -0.21,
+    "w_gust": -0.3,
+    "f_tobiishi": 12.36,
+    "f_after_renkyu": 8.75,
+    "f_kenmin": 6.22,
+    "f_school_trip": 7.47,
+    "f_grad_trip": 15.33,
+    "f_lunar_ny": 5.74,
+    "e_merch_d47": -9.77,
+    "e_short": -17.84,
+    "e_other_short": 6.29,
+    "p_price": -7.02
    },
    "latestYear": 2026,
    "clim": [
@@ -190,21 +191,21 @@
      "gust": 0.183
     },
     {
-     "h": 0.204,
+     "h": 0.202,
      "heavy": 0,
      "hot": 0,
      "cold": 0.032,
      "pre": 0.043,
-     "am": 0.118,
-     "gust": 0.14
+     "am": 0.117,
+     "gust": 0.138
     }
    ],
    "priceMean": 9629,
-   "levelAdj": -3.7,
+   "levelAdj": -3.5,
    "thresholds": [
     45,
     62,
-    79,
+    78,
     92
    ],
    "adopted": [
@@ -214,6 +215,7 @@
     "f_school_trip",
     "f_grad_trip",
     "f_lunar_ny",
+    "e_merch_d47",
     "e_short",
     "e_other_short",
     "p_price"
@@ -222,19 +224,19 @@
     {
      "id": "f_tobiishi",
      "n": 9,
-     "effect": 13.8,
+     "effect": 13.7,
      "ci": 10.8,
      "t": 2.5,
-     "coef": 12.02,
+     "coef": 11.96,
      "status": "採用"
     },
     {
      "id": "f_after_renkyu",
      "n": 39,
-     "effect": 12.3,
+     "effect": 12.6,
      "ci": 7.9,
-     "t": 3,
-     "coef": 8.68,
+     "t": 3.1,
+     "coef": 8.48,
      "status": "採用"
     },
     {
@@ -243,7 +245,7 @@
      "effect": 3.3,
      "ci": 3.8,
      "t": 1.7,
-     "coef": 2.1,
+     "coef": 2.07,
      "status": "効果はっきりせず"
     },
     {
@@ -252,25 +254,25 @@
      "effect": 15.1,
      "ci": 8.9,
      "t": 3.3,
-     "coef": 7.58,
+     "coef": 7.33,
      "status": "採用"
     },
     {
      "id": "f_summer_end",
      "n": 20,
-     "effect": 3,
-     "ci": 10.3,
-     "t": 0.6,
-     "coef": 0.54,
+     "effect": 2.9,
+     "ci": 10.4,
+     "t": 0.5,
+     "coef": 0.53,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_new_term",
      "n": 40,
-     "effect": 3.6,
+     "effect": 3.5,
      "ci": 4.9,
-     "t": 1.5,
-     "coef": -0.69,
+     "t": 1.4,
+     "coef": -0.77,
      "status": "効果はっきりせず"
     },
     {
@@ -279,58 +281,58 @@
      "effect": -3.9,
      "ci": 6,
      "t": -1.3,
-     "coef": -4.37,
+     "coef": -4.38,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_school_trip",
      "n": 77,
-     "effect": 8.6,
+     "effect": 8.7,
      "ci": 4.5,
-     "t": 3.7,
-     "coef": 6.56,
+     "t": 3.8,
+     "coef": 6.52,
      "status": "採用"
     },
     {
      "id": "f_exam",
      "n": 89,
-     "effect": -2.7,
+     "effect": -2.6,
      "ci": 3.3,
-     "t": -1.6,
-     "coef": 3.37,
+     "t": -1.5,
+     "coef": 3.29,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_grad_trip",
      "n": 99,
-     "effect": 10.7,
+     "effect": 10.8,
      "ci": 2.6,
-     "t": 8.1,
-     "coef": 15.68,
+     "t": 8.2,
+     "coef": 15.63,
      "status": "採用"
     },
     {
      "id": "f_univ_sep",
      "n": 55,
-     "effect": 1.9,
+     "effect": 2,
      "ci": 4.5,
      "t": 0.9,
-     "coef": -1.75,
+     "coef": -1.42,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_dec_first",
-     "n": 15,
-     "effect": -2.9,
-     "ci": 7.7,
-     "t": -0.7,
-     "coef": -2.34,
+     "n": 16,
+     "effect": -3.6,
+     "ci": 8.6,
+     "t": -0.8,
+     "coef": -3.98,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_china_gw",
      "n": 28,
-     "effect": 1.5,
+     "effect": 1.4,
      "ci": 9.4,
      "t": 0.3,
      "coef": -10.18,
@@ -339,7 +341,7 @@
     {
      "id": "f_lunar_ny",
      "n": 36,
-     "effect": 5.4,
+     "effect": 5.5,
      "ci": 4.8,
      "t": 2.2,
      "coef": 5.66,
@@ -349,8 +351,8 @@
      "id": "f_mickey_bday",
      "n": 4,
      "effect": -12.5,
-     "ci": 26.3,
-     "t": -0.9,
+     "ci": 25.7,
+     "t": -1,
      "coef": null,
      "status": "データ不足"
     },
@@ -360,14 +362,14 @@
      "effect": -0.8,
      "ci": 10.9,
      "t": -0.1,
-     "coef": -1.96,
+     "coef": -1.98,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_park_anniv",
      "n": 4,
-     "effect": -0.3,
-     "ci": 9.8,
+     "effect": 0,
+     "ci": 10.2,
      "t": 0,
      "coef": null,
      "status": "データ不足"
@@ -375,10 +377,10 @@
     {
      "id": "e_event_eve",
      "n": 15,
-     "effect": -6.8,
+     "effect": -6.5,
      "ci": 8.5,
-     "t": -1.6,
-     "coef": -5.79,
+     "t": -1.5,
+     "coef": -4.08,
      "status": "効果はっきりせず"
     },
     {
@@ -386,26 +388,26 @@
      "n": 103,
      "effect": 1.8,
      "ci": 3.4,
-     "t": 1.1,
-     "coef": 0.75,
+     "t": 1,
+     "coef": 0.68,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_event_last",
      "n": 100,
-     "effect": -1.1,
+     "effect": -0.8,
      "ci": 3.8,
-     "t": -0.5,
-     "coef": -1.62,
+     "t": -0.4,
+     "coef": -1.67,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch",
-     "n": 4,
-     "effect": -21.8,
-     "ci": 15.4,
-     "t": -2.8,
-     "coef": null,
+     "n": 5,
+     "effect": -25.2,
+     "ci": 14,
+     "t": -3.5,
+     "coef": -10.56,
      "status": "データ不足"
     },
     {
@@ -414,17 +416,17 @@
      "effect": -6,
      "ci": 9.2,
      "t": -1.3,
-     "coef": -5.66,
+     "coef": -6.33,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch_d47",
-     "n": 13,
-     "effect": -8.5,
-     "ci": 9.4,
-     "t": -1.8,
-     "coef": -9.53,
-     "status": "効果はっきりせず"
+     "n": 14,
+     "effect": -10.6,
+     "ci": 9.7,
+     "t": -2.1,
+     "coef": -10.15,
+     "status": "採用"
     },
     {
      "id": "e_merch_wkend",
@@ -432,7 +434,7 @@
      "effect": -4.6,
      "ci": 11.1,
      "t": -0.8,
-     "coef": 0.89,
+     "coef": 0.79,
      "status": "効果はっきりせず"
     },
     {
@@ -458,67 +460,67 @@
     {
      "id": "e_short",
      "n": 35,
-     "effect": -16.5,
+     "effect": -16.3,
      "ci": 6.8,
      "t": -4.7,
-     "coef": -17.82,
+     "coef": -17.68,
      "status": "採用"
     },
     {
      "id": "e_other_short",
      "n": 33,
      "effect": 7.1,
-     "ci": 5.9,
+     "ci": 5.8,
      "t": 2.4,
-     "coef": 5.77,
+     "coef": 5.73,
      "status": "採用"
     },
     {
      "id": "p_price",
-     "n": 1124,
-     "effect": -3.5,
+     "n": 1125,
+     "effect": -3.6,
      "ci": 1.1,
-     "t": -6.1,
-     "coef": -6.82,
+     "t": -6.2,
+     "coef": -6.78,
      "continuous": true,
      "status": "採用"
     }
    ],
    "validation": {
-    "n": 334,
+    "n": 335,
     "from": "2026-01-01",
-    "to": "2026-11-30",
-    "mae": 17.7,
-    "corr": 0.52,
+    "to": "2026-12-01",
+    "mae": 17.8,
+    "corr": 0.51,
     "levelWithin1": 0.72,
     "quietPrecision": 0.57
    },
    "validationWeather": {
-    "n": 334,
+    "n": 335,
     "from": "2026-01-01",
-    "to": "2026-11-30",
+    "to": "2026-12-01",
     "mae": 16.4,
-    "corr": 0.63,
+    "corr": 0.62,
     "levelWithin1": 0.75,
     "quietPrecision": 0.61
    },
    "validationBase": {
     "noWeather": {
-     "n": 334,
+     "n": 335,
      "from": "2026-01-01",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "mae": 19.6,
      "corr": 0.45,
-     "levelWithin1": 0.68,
+     "levelWithin1": 0.67,
      "quietPrecision": 0.54
     },
     "weather": {
-     "n": 334,
+     "n": 335,
      "from": "2026-01-01",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "mae": 18.4,
-     "corr": 0.57,
-     "levelWithin1": 0.69,
+     "corr": 0.56,
+     "levelWithin1": 0.7,
      "quietPrecision": 0.56
     }
    },
@@ -533,60 +535,60 @@
    ],
    "trained": {
     "from": "2023-01-01",
-    "to": "2026-11-30",
-    "n": 1430
+    "to": "2026-12-01",
+    "n": 1431
    }
   },
   "tds": {
    "coefs": {
-    "m_1": 12.42,
-    "m_2": 20.29,
-    "m_3": 28.01,
+    "m_1": 12.39,
+    "m_2": 20.26,
+    "m_3": 28.03,
     "m_4": 17.98,
-    "m_5": 17.75,
+    "m_5": 17.73,
     "m_6": 21.06,
-    "m_7": 8.62,
-    "m_8": 7.68,
+    "m_7": 8.61,
+    "m_8": 7.67,
     "m_9": 10.75,
-    "m_10": 20.87,
-    "m_11": 36.33,
-    "m_12": 33.56,
-    "d_offoff": 28.05,
-    "d_offwork": 11.88,
-    "d_workoff": 15.86,
-    "d_mon": 14.86,
-    "d_tue": 2.93,
+    "m_10": 20.97,
+    "m_11": 36.57,
+    "m_12": 32.99,
+    "d_offoff": 28.17,
+    "d_offwork": 11.97,
+    "d_workoff": 15.88,
+    "d_mon": 14.88,
+    "d_tue": 2.6,
     "d_thu": 10.46,
-    "d_renkyu_mid": 15.07,
-    "d_renkyu_last": 3.58,
-    "p_newyear": 9.54,
-    "p_spring": 27.58,
-    "p_gw": 0.6,
-    "p_summer": 14.02,
-    "p_obon": 15.55,
-    "p_halloween": 3.87,
-    "p_xmas": 12.01,
-    "p_xmas_day": -0.27,
-    "y_2024": 11.53,
-    "y_2025": 22.06,
-    "y_2026": 33.67,
-    "w_rain_hours": -2.06,
+    "d_renkyu_mid": 15.08,
+    "d_renkyu_last": 3.55,
+    "p_newyear": 9.76,
+    "p_spring": 27.67,
+    "p_gw": 0.61,
+    "p_summer": 14.11,
+    "p_obon": 15.56,
+    "p_halloween": 3.89,
+    "p_xmas": 11.82,
+    "p_xmas_day": 0.15,
+    "y_2024": 11.56,
+    "y_2025": 22.11,
+    "y_2026": 33.57,
+    "w_rain_hours": -2.05,
     "w_rain_hours_off": -0.55,
-    "w_heavy": -1.28,
-    "w_hot": -12.79,
-    "w_cold": -3.92,
+    "w_heavy": -1.34,
+    "w_hot": -12.84,
+    "w_cold": -3.88,
     "w_pre": -7.89,
     "w_am": -0.79,
-    "w_gust": 0.81,
-    "f_tobiishi": 10.84,
-    "f_after_renkyu": 10.36,
-    "f_gw_after": -5.5,
-    "f_grad_trip": 14.89,
-    "f_lunar_ny": 6.03,
-    "e_event_first": 2.18,
-    "e_short": -23.6,
-    "e_other_short": 8.65,
-    "p_price": -7.47
+    "w_gust": 0.86,
+    "f_tobiishi": 10.81,
+    "f_after_renkyu": 10.52,
+    "f_gw_after": -5.49,
+    "f_grad_trip": 14.9,
+    "f_lunar_ny": 6.07,
+    "e_event_first": 2.2,
+    "e_short": -23.59,
+    "e_other_short": 8.66,
+    "p_price": -7.57
    },
    "latestYear": 2026,
    "clim": [
@@ -690,20 +692,20 @@
      "gust": 0.183
     },
     {
-     "h": 0.204,
+     "h": 0.202,
      "heavy": 0,
      "hot": 0,
      "cold": 0.032,
      "pre": 0.043,
-     "am": 0.118,
-     "gust": 0.14
+     "am": 0.117,
+     "gust": 0.138
     }
    ],
    "priceMean": 9629,
-   "levelAdj": -5.6,
+   "levelAdj": -6,
    "thresholds": [
     51,
-    67,
+    66,
     78,
     91
    ],
@@ -725,43 +727,43 @@
      "effect": 19.9,
      "ci": 10.2,
      "t": 3.8,
-     "coef": 10.27,
+     "coef": 10.41,
      "status": "採用"
     },
     {
      "id": "f_after_renkyu",
      "n": 39,
-     "effect": 15.2,
+     "effect": 15.3,
      "ci": 7.9,
      "t": 3.8,
-     "coef": 10.3,
+     "coef": 10.35,
      "status": "採用"
     },
     {
      "id": "f_payday",
      "n": 96,
-     "effect": 4.5,
+     "effect": 4.4,
      "ci": 4.1,
      "t": 2.1,
-     "coef": 0.49,
+     "coef": 0.47,
      "status": "ほかの要因と区別できず"
     },
     {
      "id": "f_kenmin",
      "n": 15,
-     "effect": 11.4,
+     "effect": 11.3,
      "ci": 10.3,
-     "t": 2.2,
-     "coef": 1.71,
+     "t": 2.1,
+     "coef": 1.59,
      "status": "ほかの要因と区別できず"
     },
     {
      "id": "f_summer_end",
      "n": 20,
-     "effect": 5.3,
+     "effect": 5.2,
      "ci": 8.6,
      "t": 1.2,
-     "coef": 2.7,
+     "coef": 2.85,
      "status": "効果はっきりせず"
     },
     {
@@ -770,31 +772,31 @@
      "effect": -1.6,
      "ci": 4.9,
      "t": -0.7,
-     "coef": -3.46,
+     "coef": -3.52,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_gw_after",
      "n": 30,
-     "effect": -7.4,
-     "ci": 5.2,
+     "effect": -7.5,
+     "ci": 5.3,
      "t": -2.8,
-     "coef": -4.55,
+     "coef": -4.57,
      "status": "採用"
     },
     {
      "id": "f_school_trip",
      "n": 77,
-     "effect": 3.1,
+     "effect": 3,
      "ci": 4.8,
      "t": 1.2,
-     "coef": 3.54,
+     "coef": 3.52,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_exam",
      "n": 89,
-     "effect": 1.6,
+     "effect": 1.5,
      "ci": 3.5,
      "t": 0.9,
      "coef": 1.1,
@@ -805,8 +807,8 @@
      "n": 99,
      "effect": 12.9,
      "ci": 3,
-     "t": 8.3,
-     "coef": 15.33,
+     "t": 8.4,
+     "coef": 15.29,
      "status": "採用"
     },
     {
@@ -815,16 +817,16 @@
      "effect": 3.4,
      "ci": 5,
      "t": 1.3,
-     "coef": 0.94,
+     "coef": 1,
      "status": "効果はっきりせず"
     },
     {
      "id": "f_dec_first",
-     "n": 15,
-     "effect": 0.6,
-     "ci": 6.8,
-     "t": 0.2,
-     "coef": -3.59,
+     "n": 16,
+     "effect": -0.1,
+     "ci": 7.3,
+     "t": 0,
+     "coef": -5.23,
      "status": "効果はっきりせず"
     },
     {
@@ -833,7 +835,7 @@
      "effect": 5.1,
      "ci": 7.6,
      "t": 1.3,
-     "coef": -6.66,
+     "coef": -6.68,
      "status": "効果はっきりせず"
     },
     {
@@ -842,14 +844,14 @@
      "effect": 11.2,
      "ci": 5.1,
      "t": 4.3,
-     "coef": 5.81,
+     "coef": 5.82,
      "status": "採用"
     },
     {
      "id": "f_mickey_bday",
      "n": 4,
-     "effect": -1.3,
-     "ci": 20.8,
+     "effect": -1,
+     "ci": 20.5,
      "t": -0.1,
      "coef": null,
      "status": "データ不足"
@@ -857,7 +859,7 @@
     {
      "id": "f_char_day",
      "n": 8,
-     "effect": -3.8,
+     "effect": -3.9,
      "ci": 10.4,
      "t": -0.7,
      "coef": -1.29,
@@ -866,8 +868,8 @@
     {
      "id": "f_park_anniv",
      "n": 4,
-     "effect": -2.8,
-     "ci": 14.6,
+     "effect": -3,
+     "ci": 14.5,
      "t": -0.4,
      "coef": null,
      "status": "データ不足"
@@ -875,10 +877,10 @@
     {
      "id": "e_event_eve",
      "n": 11,
-     "effect": -4.9,
-     "ci": 9.9,
-     "t": -1,
-     "coef": -4.2,
+     "effect": -4.7,
+     "ci": 9.8,
+     "t": -0.9,
+     "coef": -3.94,
      "status": "効果はっきりせず"
     },
     {
@@ -886,26 +888,26 @@
      "n": 77,
      "effect": 4.9,
      "ci": 4.5,
-     "t": 2.2,
-     "coef": 2.91,
+     "t": 2.1,
+     "coef": 2.99,
      "status": "採用"
     },
     {
      "id": "e_event_last",
      "n": 79,
-     "effect": -1.7,
+     "effect": -1.6,
      "ci": 4.4,
      "t": -0.7,
-     "coef": -3.22,
+     "coef": -3.24,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch",
-     "n": 9,
-     "effect": -0.2,
+     "n": 10,
+     "effect": -2.8,
      "ci": 11.6,
-     "t": 0,
-     "coef": 1.13,
+     "t": -0.5,
+     "coef": -0.13,
      "status": "効果はっきりせず"
     },
     {
@@ -914,25 +916,25 @@
      "effect": -1.3,
      "ci": 7.7,
      "t": -0.3,
-     "coef": -2.84,
+     "coef": -3.05,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch_d47",
-     "n": 33,
-     "effect": -1.3,
+     "n": 34,
+     "effect": -2,
      "ci": 5.7,
-     "t": -0.5,
-     "coef": -4.41,
+     "t": -0.7,
+     "coef": -5.01,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch_wkend",
      "n": 18,
-     "effect": -0.4,
+     "effect": -0.3,
      "ci": 8.3,
      "t": -0.1,
-     "coef": 0.77,
+     "coef": 1.04,
      "status": "効果はっきりせず"
     },
     {
@@ -948,10 +950,10 @@
     {
      "id": "e_open",
      "n": 7,
-     "effect": -33.1,
-     "ci": 9.9,
+     "effect": -33.3,
+     "ci": 10,
      "t": -6.5,
-     "coef": -9.46,
+     "coef": -9.44,
      "status": "データ不足"
     },
     {
@@ -965,7 +967,7 @@
      "effect": -21.1,
      "ci": 5.8,
      "t": -7.1,
-     "coef": -24.21,
+     "coef": -24.24,
      "status": "採用"
     },
     {
@@ -973,53 +975,53 @@
      "n": 35,
      "effect": 14.6,
      "ci": 6.2,
-     "t": 4.7,
-     "coef": 8.99,
+     "t": 4.6,
+     "coef": 9.06,
      "status": "採用"
     },
     {
      "id": "p_price",
-     "n": 1124,
+     "n": 1125,
      "effect": -2.8,
      "ci": 1.2,
      "t": -4.7,
-     "coef": -7.3,
+     "coef": -7.36,
      "continuous": true,
      "status": "採用"
     }
    ],
    "validation": {
-    "n": 334,
+    "n": 335,
     "from": "2026-01-01",
-    "to": "2026-11-30",
+    "to": "2026-12-01",
     "mae": 19.3,
     "corr": 0.42,
-    "levelWithin1": 0.63,
+    "levelWithin1": 0.64,
     "quietPrecision": 0.51
    },
    "validationWeather": {
-    "n": 334,
+    "n": 335,
     "from": "2026-01-01",
-    "to": "2026-11-30",
+    "to": "2026-12-01",
     "mae": 17.9,
     "corr": 0.56,
     "levelWithin1": 0.7,
-    "quietPrecision": 0.56
+    "quietPrecision": 0.55
    },
    "validationBase": {
     "noWeather": {
-     "n": 334,
+     "n": 335,
      "from": "2026-01-01",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "mae": 19.7,
      "corr": 0.3,
      "levelWithin1": 0.6,
      "quietPrecision": 0.48
     },
     "weather": {
-     "n": 334,
+     "n": 335,
      "from": "2026-01-01",
-     "to": "2026-11-30",
+     "to": "2026-12-01",
      "mae": 18.4,
      "corr": 0.46,
      "levelWithin1": 0.64,
@@ -1037,8 +1039,8 @@
    ],
    "trained": {
     "from": "2023-01-01",
-    "to": "2026-11-30",
-    "n": 1430
+    "to": "2026-12-01",
+    "n": 1431
    }
   }
  }
