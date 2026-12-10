@@ -22,7 +22,7 @@ const PARK_JA = { tdl: "ランド", tds: "シー" };
 const readJSON = (p, fb) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : fb);
 const readCSV = (p) => {
   if (!fs.existsSync(p)) return [];
-  const [head, ...lines] = fs.readFileSync(p, "utf8").trim().split("\n");
+  const [head, ...lines] = fs.readFileSync(p, "utf8").trim().split(/\r?\n/);
   const h = head.split(",");
   return lines.filter(Boolean).map((l) => { const c = l.split(","); return Object.fromEntries(h.map((k, i) => [k, c.slice(i, i === h.length - 1 ? undefined : i + 1).join(",")])); });
 };

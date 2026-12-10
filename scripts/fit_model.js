@@ -39,7 +39,7 @@ const PRICES = Object.fromEntries(["tdl", "tds"].map((p) => [p, (EVENTS[p] && EV
 let PRICE_MEAN = {};
 
 function readHistory(park) {
-  const lines = fs.readFileSync(path.join(ROOT, "data/history", `${park}.csv`), "utf8").trim().split("\n");
+  const lines = fs.readFileSync(path.join(ROOT, "data/history", `${park}.csv`), "utf8").trim().split(/\r?\n/);
   const head = lines.shift().split(",");
   const tags = (EVENTS[park] && EVENTS[park].tags) || {};
   return lines.map((l) => {
