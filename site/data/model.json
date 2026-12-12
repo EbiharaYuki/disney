@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:43",
+ "generated_at": "2026-12-12T11:18",
  "source": "Queue-Times.com crowd calendar",
  "adoptRule": {
   "minDays": 8,
@@ -13,7 +13,7 @@
    "levelDays": 45
   },
   "backtest": {
-   "tdl": 16.51,
+   "tdl": 16.52,
    "tds": 16.12,
    "avg": 16.32,
    "folds": 6
@@ -46,48 +46,48 @@
     "m_5": 14.11,
     "m_6": 13.57,
     "m_7": 1.6,
-    "m_8": 3.42,
+    "m_8": 3.43,
     "m_9": 1.4,
-    "m_10": 20.25,
-    "m_11": 32.8,
-    "m_12": 33.19,
-    "d_offoff": 35.79,
-    "d_offwork": 20.66,
+    "m_10": 20.26,
+    "m_11": 32.79,
+    "m_12": 33.21,
+    "d_offoff": 35.8,
+    "d_offwork": 20.65,
     "d_workoff": 15.51,
-    "d_mon": 15.48,
-    "d_tue": 3.02,
+    "d_mon": 15.47,
+    "d_tue": 3.01,
     "d_thu": 6.46,
     "d_renkyu_mid": 10.98,
-    "d_renkyu_last": 3.3,
-    "p_newyear": 6.16,
-    "p_spring": 29.36,
+    "d_renkyu_last": 3.32,
+    "p_newyear": 6.15,
+    "p_spring": 29.37,
     "p_gw": 2.9,
     "p_summer": 14.64,
     "p_obon": 17.77,
     "p_halloween": 9.71,
-    "p_xmas": 14.28,
-    "p_xmas_day": 7.17,
+    "p_xmas": 14.25,
+    "p_xmas_day": 7.19,
     "y_2024": 19.49,
     "y_2025": 18.26,
     "y_2026": 28.99,
-    "w_rain_hours": -2.22,
+    "w_rain_hours": -2.23,
     "w_rain_hours_off": -0.53,
-    "w_heavy": -1.74,
+    "w_heavy": -1.72,
     "w_hot": -13.63,
     "w_cold": -5.45,
     "w_pre": -10.17,
     "w_am": 0.6,
     "w_gust": -0.12,
-    "f_tobiishi": 12.34,
-    "f_after_renkyu": 8.82,
-    "f_kenmin": 6.28,
+    "f_tobiishi": 12.35,
+    "f_after_renkyu": 8.83,
+    "f_kenmin": 6.3,
     "f_school_trip": 7.67,
     "f_grad_trip": 15.66,
     "f_lunar_ny": 6.06,
-    "e_merch_d47": -10.39,
-    "e_short": -19.03,
-    "e_other_short": 6.5,
-    "p_price": -7.32
+    "e_merch_d47": -10.45,
+    "e_short": -19.09,
+    "e_other_short": 6.51,
+    "p_price": -7.33
    },
    "latestYear": 2026,
    "clim": [
@@ -227,7 +227,7 @@
      "effect": 13.6,
      "ci": 10.8,
      "t": 2.5,
-     "coef": 11.99,
+     "coef": 12,
      "status": "採用"
     },
     {
@@ -236,7 +236,7 @@
      "effect": 12.2,
      "ci": 7.9,
      "t": 3,
-     "coef": 8.58,
+     "coef": 8.6,
      "status": "採用"
     },
     {
@@ -251,17 +251,17 @@
     {
      "id": "f_kenmin",
      "n": 15,
-     "effect": 15.1,
-     "ci": 9,
+     "effect": 15.3,
+     "ci": 9.1,
      "t": 3.3,
-     "coef": 7.29,
+     "coef": 7.31,
      "status": "採用"
     },
     {
      "id": "f_summer_end",
      "n": 20,
      "effect": 2.5,
-     "ci": 10.3,
+     "ci": 10.4,
      "t": 0.5,
      "coef": 0.3,
      "status": "効果はっきりせず"
@@ -272,7 +272,7 @@
      "effect": 3.3,
      "ci": 4.9,
      "t": 1.3,
-     "coef": -0.86,
+     "coef": -0.87,
      "status": "効果はっきりせず"
     },
     {
@@ -326,7 +326,7 @@
      "effect": -2.6,
      "ci": 8.6,
      "t": -0.6,
-     "coef": -4.66,
+     "coef": -4.7,
      "status": "効果はっきりせず"
     },
     {
@@ -335,7 +335,7 @@
      "effect": 1.1,
      "ci": 9.4,
      "t": 0.2,
-     "coef": -10.23,
+     "coef": -10.22,
      "status": "効果はっきりせず"
     },
     {
@@ -343,7 +343,7 @@
      "n": 36,
      "effect": 5.1,
      "ci": 4.9,
-     "t": 2.1,
+     "t": 2,
      "coef": 5.97,
      "status": "採用"
     },
@@ -389,7 +389,7 @@
      "effect": 1.9,
      "ci": 3.3,
      "t": 1.1,
-     "coef": 1.02,
+     "coef": 1.03,
      "status": "効果はっきりせず"
     },
     {
@@ -404,37 +404,37 @@
     {
      "id": "e_merch",
      "n": 5,
-     "effect": -22.6,
-     "ci": 12.5,
+     "effect": -22.4,
+     "ci": 12.6,
      "t": -3.5,
-     "coef": -9.47,
+     "coef": -9.42,
      "status": "データ不足"
     },
     {
      "id": "e_merch_d13",
      "n": 15,
-     "effect": -8.1,
-     "ci": 8.3,
+     "effect": -7.9,
+     "ci": 8.4,
      "t": -1.9,
-     "coef": -6.21,
+     "coef": -6.24,
      "status": "効果はっきりせず"
     },
     {
      "id": "e_merch_d47",
      "n": 20,
-     "effect": -10.4,
+     "effect": -10.5,
      "ci": 7.1,
      "t": -2.9,
-     "coef": -10.54,
+     "coef": -10.61,
      "status": "採用"
     },
     {
      "id": "e_merch_wkend",
      "n": 10,
-     "effect": -3.3,
+     "effect": -3.2,
      "ci": 8.8,
      "t": -0.7,
-     "coef": 2.35,
+     "coef": 2.42,
      "status": "効果はっきりせず"
     },
     {
@@ -462,17 +462,17 @@
      "n": 36,
      "effect": -16.3,
      "ci": 6.7,
-     "t": -4.8,
-     "coef": -18.2,
+     "t": -4.7,
+     "coef": -18.26,
      "status": "採用"
     },
     {
      "id": "e_other_short",
      "n": 33,
-     "effect": 7.2,
+     "effect": 7.3,
      "ci": 5.8,
-     "t": 2.4,
-     "coef": 6.03,
+     "t": 2.5,
+     "coef": 6.04,
      "status": "採用"
     },
     {
@@ -481,7 +481,7 @@
      "effect": -3.2,
      "ci": 1.1,
      "t": -5.7,
-     "coef": -7.12,
+     "coef": -7.13,
      "continuous": true,
      "status": "採用"
     }
