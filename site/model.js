@@ -109,6 +109,7 @@
     { id: "f_grad_trip", group: "学校", label: "大学生の春休み・卒業旅行シーズンの平日", src: "ブログ", fn: (c) => !c.off && md(c, 2, 11, 3, 19) },
     { id: "f_univ_sep", group: "学校", label: "大学生の夏休み（9月前半の平日）", src: "定番", fn: (c) => !c.off && md(c, 9, 1, 9, 20) },
     { id: "f_dec_first", group: "季節", label: "12月第1週の平日", src: "ブログ", fn: (c) => !c.off && md(c, 12, 1, 12, 7) },
+    { id: "f_dec_weekend", group: "季節", label: "12月の土日・休日（クリスマス直前まで）", src: "点検", fn: (c) => c.off && c.m === 12 && c.d <= 22 },
     { id: "f_china_gw", group: "海外", label: "中国の国慶節（10/1〜7）", src: "定番", fn: (c) => md(c, 10, 1, 10, 7) },
     { id: "f_lunar_ny", group: "海外", label: "春節（中華圏の旧正月）", src: "定番", fn: (c) => nearLunarNY(c.dt) },
     { id: "f_mickey_bday", group: "記念日", label: "ミッキー＆ミニーの誕生日（11/18）", src: "ご提案", fn: (c) => c.m === 11 && c.d === 18 },
