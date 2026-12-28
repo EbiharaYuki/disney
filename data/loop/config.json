@@ -26,66 +26,66 @@
    "ridge": 3,
    "halfLife": 0,
    "levelDays": 45,
-   "tdl": 16.6,
-   "tds": 15.77,
-   "avg": 16.19
+   "tdl": 16.43,
+   "tds": 15.56,
+   "avg": 16
   },
   {
    "ridge": 0.5,
    "halfLife": 0,
    "levelDays": 45,
-   "tdl": 16.71,
-   "tds": 15.75,
-   "avg": 16.23
+   "tdl": 16.63,
+   "tds": 15.61,
+   "avg": 16.12
   },
   {
    "ridge": 3,
    "halfLife": 365,
    "levelDays": 45,
-   "tdl": 16.58,
-   "tds": 16.01,
-   "avg": 16.3
+   "tdl": 16.43,
+   "tds": 15.8,
+   "avg": 16.12
   },
   {
    "ridge": 0.5,
    "halfLife": 365,
    "levelDays": 45,
-   "tdl": 16.65,
+   "tdl": 16.51,
    "tds": 16.65,
-   "avg": 16.65
+   "avg": 16.58
   },
   {
    "ridge": 3,
    "halfLife": 365,
    "levelDays": 0,
-   "tdl": 17.1,
-   "tds": 17.64,
-   "avg": 17.37
+   "tdl": 16.92,
+   "tds": 17.36,
+   "avg": 17.14
   },
   {
    "ridge": 3,
    "halfLife": 0,
    "levelDays": 0,
-   "tdl": 16.85,
-   "tds": 18.13,
-   "avg": 17.49
+   "tdl": 16.73,
+   "tds": 17.84,
+   "avg": 17.29
   },
   {
    "ridge": 0.5,
    "halfLife": 0,
    "levelDays": 0,
-   "tdl": 16.97,
-   "tds": 18.2,
-   "avg": 17.59
+   "tdl": 16.89,
+   "tds": 17.99,
+   "avg": 17.44
   },
   {
    "ridge": 0.5,
    "halfLife": 365,
    "levelDays": 0,
-   "tdl": 17.11,
+   "tdl": 16.95,
    "tds": 18.14,
-   "avg": 17.63
+   "avg": 17.55
   }
  ],
- "updated": "2026-12-27T22:47"
+ "updated": "2026-12-28T01:26"
 }
