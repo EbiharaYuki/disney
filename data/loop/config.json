@@ -58,7 +58,7 @@
    "ridge": 3,
    "halfLife": 365,
    "levelDays": 0,
-   "tdl": 17.08,
+   "tdl": 17.07,
    "tds": 16.32,
    "avg": 16.7
   },
@@ -74,18 +74,18 @@
    "ridge": 0.5,
    "halfLife": 0,
    "levelDays": 0,
-   "tdl": 17.23,
+   "tdl": 17.22,
    "tds": 16.92,
-   "avg": 17.08
+   "avg": 17.07
   },
   {
    "ridge": 0.5,
    "halfLife": 365,
    "levelDays": 0,
-   "tdl": 17.24,
+   "tdl": 17.23,
    "tds": 17.67,
    "avg": 17.45
   }
  ],
- "updated": "2027-01-02T02:06"
+ "updated": "2027-01-02T19:02"
 }
